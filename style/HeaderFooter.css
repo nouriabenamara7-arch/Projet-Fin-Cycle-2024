@@ -1,0 +1,364 @@
+* {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #28bf96;
+  --primary-color-dark: #209677;
+  --text-dark: #111827;
+  --text-light: #6b7280;
+  --white: #ffffff;
+  --blue: #4267b2; /* Couleur bleue pour Facebook */
+  --green: #25d366; /* Couleur verte pour WhatsApp */
+  --pink: #e1306c; /* Couleur rose pour Instagram */
+}
+
+body {
+  background-color: #98c0c0;
+}
+
+.container-1 {
+  max-width: 1200px;
+  margin: auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.bouton {
+  margin: 20px;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  outline: none;
+  border: none;
+  font-size: 1rem;
+  color: var(--white);
+  width: 140px;
+  font-size: medium;
+  height: 50px;
+  background-color: var(--primary-color);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--primary-color-dark);
+}
+
+.btn a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.btn a:hover {
+  font-size: 15px;
+}
+
+.space {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-column-gap: 10px;
+  margin-right: 60px;
+}
+
+nav {
+  padding: 2rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color:#ffffff;
+  background-color: #23283D;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px #209677;
+}
+
+.nav__logo a {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.nav__logo a:hover {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.nav__links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.link a {
+  text-decoration: none;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.link a:hover {
+  color: var(--primary-color);
+  font-size: 20px;
+}
+
+.dropdown-menu {
+  margin-top: 50px;
+  position: relative;
+
+}
+
+.dropdown-content {
+  font-size: medium;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #7dd8be;
+  width: 140px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.dropdown-content.active {
+  display: block;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 15px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+  font-size: 16px;
+}
+
+/* Ajout de l'icône du menu burger */
+.menu-icon {
+  font-size: 24px;
+  cursor: pointer;
+  display: none; 
+}
+@media screen and (max-width: 768px) {
+  .nav__links {
+      display: none; /* Cacher les liens de navigation par défaut */
+      justify-content: space-around; /* Centrer horizontalement les boutons */
+  }
+
+  .menu-icon {
+      display: block;
+  }
+
+  /* Afficher les liens de navigation sous forme de menu déroulant lorsqu'ils sont actifs */
+  .nav__links.active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background-color: #23283D;
+    width: 100%;
+    padding: 20px;
+    margin-top: 30px;
+}
+  .dropdown-content.active {
+      display: block;
+      width: 400px;
+      text-align: center;
+      z-index: 2; 
+  }
+
+  .link a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-bottom: 10px;
+  }
+  .space {
+      display: flex;
+      flex-direction: column; 
+      margin: auto;
+  }
+  .btn {
+      width: 400px; 
+  }
+}
+
+/* Footer styles */
+footer {
+  margin-top: 100px;
+  margin-bottom: 300px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--text-dark); /* Couleur de fond pour le footer */
+  position: relative; /* Ajout d'une position relative au footer */
+}
+
+.info .separator-line {
+  margin-top: 120px; /* Réduire la marge pour le séparateur */
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  z-index: -1; /* Définir un z-index inférieur pour le séparateur */
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+}
+
+.info .separator-text {
+  margin-top: 100px;
+  margin-bottom: 60px;
+  color: var(--primary-color); /* Couleur de texte pour le séparateur */
+  position: relative;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -20px;
+  margin-bottom: 100px;
+}
+
+.wrapper .button {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  margin :10px;
+  justify-content: center; /* Ajout de cette propriété pour centrer le contenu */
+  border-radius: 50%; /* Utilisation de border-radius pour créer un cercle */
+  cursor: pointer;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-out;
+  flex-shrink: 0; /* Éviter que les boutons ne se réduisent en largeur */
+}
+
+.wrapper .button .icon {
+  color: #fff;
+  font-size: 20px;
+  display: inline-block;
+  height: 60px;
+  width: 60px;
+  text-align: center;
+  line-height: 60px;
+  transition: all 0.3s ease-out;
+  border-radius: 50%; /* Ajout de bordures arrondies pour créer des icônes rondes */
+}
+
+.iconfb {
+  background-color: var(--blue); /* Bleu pour Facebook */
+}
+
+.iconwp {
+  background-color: var(--green); /* Vert pour WhatsApp */
+}
+
+.iconinsta {
+  background-color: var(--pink); /* Rose pour Instagram */
+}
+
+.wrapper .button:hover .icon {
+  font-size: 30px;
+}
+
+.wrapper .button span {
+  display: none; /* Masquer le texte à l'intérieur du bouton */
+}
+
+.wrapper .button:hover + .button {
+  margin-left: 10px; /* Ajout de marge à gauche pour éviter le chevauchement */
+}
+
+.boite {
+  margin-right: 10px;
+  margin-top: -200px;
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.boite a {
+  color: var(--primary-color); /* Couleur de lien pour les icônes */
+  font-size: large;
+}
+
+.boite a:hover {
+  color: var(--primary-color); /* Couleur de survol pour les icônes */
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.adresse {
+  text-align: right;
+  margin-top: -80px;
+  font-weight: 500;
+  color: var(--text-light);
+}
+
+.rights {
+  margin-left: 32%;
+  color: var(--text-light);
+}
+
+@media only screen and (max-width: 768px) {
+  footer {
+      margin-bottom: 100px;
+  }
+
+  .info {
+      margin-bottom: 20px;
+  }
+
+  .info .separator-text {
+      margin-top: 80px;
+  }
+
+  .info .separator-line {
+      margin-top: 300px;
+  }
+
+  .wrapper .button {
+      margin: 10px;
+  }
+
+  .boite {
+      margin: 20px 0;
+      text-align: center;
+  }
+
+  .adresse {
+      margin: 20px 0;
+      text-align: center;
+  }
+
+  .rights {
+      margin-top: 20px;
+      text-align: center;
+  }
+}

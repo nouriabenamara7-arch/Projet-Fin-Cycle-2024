@@ -1,0 +1,75 @@
+.container {
+    min-height: 1000Px;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    background-image: url('img/Doc.png');
+    background-size: cover; /* Ajuste la taille de l'image pour couvrir l'élément */
+    background-position: center; /* Centre l'image */
+    background-repeat: no-repeat; /* Empêche la répétition de l'image */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.container h2 {
+    margin-bottom: 20px;
+}
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.container p {
+    margin-bottom: 10px;
+}
+
+.container button {
+    padding: 10px 20px;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.container button:hover {
+    background-color: #45a049;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+
+#password_form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 400px; /* Ajustez la largeur du formulaire selon vos besoins */
+}
+
+#password_form div {
+    margin-bottom: 10px;
+}
+
+#password_form label {
+    display: inline-block;
+    width: 100%; /* Utilisez 100% pour permettre au label de s'afficher sur une seule ligne */
+    max-width: 200px; /* Limitez la largeur maximale du label */
+}
+
+#password_form input {
+    margin-left :200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%; /* Utilisez 100% pour permettre à l'input de remplir le conteneur */
+    box-sizing: border-box; /* Garantit que la largeur inclut le rembourrage et la bordure */
+}
+
+@media screen and (max-width: 768px) {
+    #password_form input {
+        margin-left :0px;
+    }
+}

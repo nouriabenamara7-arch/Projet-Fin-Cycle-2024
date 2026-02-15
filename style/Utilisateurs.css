@@ -1,0 +1,153 @@
+/* Styles pour les résultats */
+.container {
+    min-height: 1000px;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    background-image: url('ProxyMed/img/map.jpg') 0.6;
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.recherche {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulaire {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: #4caf50;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+.img {
+    margin-right: 20px; 
+}
+
+.img img {
+    width: 140px; 
+    height: 150px; 
+    border-radius: 5px; 
+}
+
+.inf {
+    display: flex;
+    flex-direction: column;
+}
+
+.id {
+    display: flex;
+    margin: 5px;
+}
+
+.resultat {
+    display: flex;
+    background-color: #f0f0f0; 
+    margin-bottom: 20px; 
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    justify-content: space-between;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-basis: 30%;
+}
+
+.info {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-basis: 40%;
+}
+
+
+.map-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-basis: 50%;
+}
+
+#localisation {
+    margin-bottom: 10px; 
+}
+
+.map-container iframe {
+    width: 400px; 
+    height: 200px; 
+}
+
+h1 {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    margin-left: -30px;
+    text-align: center;
+    color: #2f8438;
+}
+#tel {
+    text-decoration: none;
+    color: black;
+    font-weight:bold ;
+}
+
+#nom,
+#prenom {
+    font-size: larger; /* Taille de police plus grande */
+    font-weight: bold; /* Police en gras */
+    margin: 5px; /* Marge autour du texte */
+}
+
+@media screen and (max-width: 768px) {
+    .recherche {
+        flex-direction: column; 
+    }
+    .resultat {
+        flex-direction: column;
+        align-items: center;
+    }
+    input[type="submit"] {
+        width: 400px;
+
+    }
+    .img {
+        width: 100px; 
+    }
+
+    .inf {
+        margin-left: 40px; 
+    }
+    .map-container iframe {
+        width: 400px; 
+    }
+}
